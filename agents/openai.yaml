@@ -1,0 +1,13 @@
+interface:
+  display_name: 汉字构形设计·以物代笔
+  short_description: 适配简繁汉字、单字与长短词句，从逐笔构形到平滑分层 SVG 交付
+  default_prompt: 用 $design-hanzi 设计「川流不息」，用物件逐笔构字，先给我看生图效果。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
