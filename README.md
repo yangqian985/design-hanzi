@@ -2,14 +2,27 @@
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 
-> **让人先读出字，再发现物件如何构成笔画。**
+> **让人先读出字，再发现物件如何构成笔画。**  
+> *Read the character first, then discover how themed objects form every stroke.*
 
 `design-hanzi` 是一个面向 AI 编程与设计助手（Antigravity / Codex / Claude Code 等）的中文创意字形设计 Skill。它用于**以主题物件直接替换汉字笔画**，覆盖简体、繁体、混排、单字与长短词句，支持从逐字构形方案、生图探索、局部返修到平滑分层 SVG 矢量交付及自动结构校验的完整流程。
 
 <p align="center">
-  <img src="assets/chagan.png" alt="查干冬捕 汉字构形风格示例" width="520" />
+  <img src="assets/chagan.png" alt="查干冬捕 汉字构形风格示例 / Chagan Winter Fishing Chinese Typography Showcase" width="520" />
 </p>
-<p align="center"><sub>内置风格参考：《查干冬捕》—— 以旗杆、雪松、冰洞、冰檐、爬犁、奔马、渔网、跃鱼与灯笼等物件直接承担笔画</sub></p>
+<p align="center"><sub>内置风格参考：《查干冬捕》—— 以旗杆、雪松、冰洞、冰檐、爬犁、奔马、渔网、跃鱼与灯笼等物件直接承担笔画<br/>Built-in Reference: <em>Chagan Winter Fishing</em> — pine branches, banner, ice arch, sled, horse, fishing net, leaping fish, and lantern directly forming each Chinese stroke</sub></p>
+
+---
+
+## English Overview
+
+**`design-hanzi`** is a visual-design AI Agent Skill (`SKILL.md`) for Antigravity, Codex, Claude Code, and compatible agents. It turns **Simplified, Traditional, or mixed Chinese characters, idioms, and display titles** into expressive **object-built pictorial typography**—from structural skeleton verification to clean, editable, layered SVGs.
+
+- **Object-as-Stroke Construction**: Verifies authentic character skeletons and key stroke distinctions first, then maps themed objects directly onto strokes via interlocking, bending, and negative space (never pasting icons onto plain letterforms).
+- **Controlled Local Revisions**: Turns brief art-direction feedback into targeted single-character or local edits while preserving approved layouts, proportions, and visual weight across multi-character sets.
+- **Production-Ready Layered SVGs**: Includes Bezier vector guidelines (`references/vector.md`) and a built-in structural preflight checker (`scripts/check_svg.py`) to audit closed paths, grouping, and color/line-art parity before handoff to Illustrator or Figma.
+- **Quick Install**: `npx skills add yangqian985/design-hanzi` (or download `design-hanzi.zip` from [Releases](https://github.com/yangqian985/design-hanzi/releases)).
+- **License**: Free for personal study, research, and non-commercial use under [CC BY-NC-SA 4.0](LICENSE). For commercial licensing, contact [@yangqian985](https://github.com/yangqian985).
 
 ---
 
